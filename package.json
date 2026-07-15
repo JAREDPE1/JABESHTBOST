@@ -1,0 +1,27 @@
+{
+  "name": "bot_wasa_abel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "check": "node --check index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@distube/yt-dlp": "^2.0.1",
+    "@distube/ytdl-core": "^4.16.12",
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "axios": "^1.17.0",
+    "docx": "^9.7.1",
+    "dotenv": "^17.4.2",
+    "pptxgenjs": "^4.0.1",
+    "pino": "^10.3.1",
+    "qrcode-terminal": "^0.12.0",
+    "yt-search": "^2.13.1"
+  }
+}
